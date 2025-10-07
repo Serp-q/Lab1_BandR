@@ -1,0 +1,21 @@
+Tue Sep 30 16:52:33 2025
+COPYRIGHT (C) B&R Industrial Automation GmbH
+
+Tue Sep 30 16:52:33 2025
+No ARsim registration found!
+
+Tue Sep 30 16:52:33 2025
+InstanceName: 01dc321178b1e6f0
+
+Tue Sep 30 16:52:33 2025
+WorkingDirectory: C:\Users\admin\3D Objects\KRBO-02-22\Golsndskyy_rule\Temp\Simulation\Config1\4PP065_0571_P74\
+
+Tue Sep 30 16:52:33 2025
+COMMAND_COLDSTART
+
+Tue Sep 30 16:52:35 2025
+Version: D4.52
+
+Tue Sep 30 17:20:01 2025
+COMMAND_TERMINATE
+
